@@ -3,3 +3,5 @@ The Banner Detector does exactly what you think it does. It can see Banners up t
 ![dector](http://i.imgur.com/IN7nOmi.png)
 
 When placed next to lattice under the influence of a worldscale, it won't be able to be broken. You can have the same effect by placing it behind iron bars. The container for the banner it uses as comparison can only be accessed from the back of the detector.
+
+Most recently Banner Detectors now also look for banners in people's hands, or on shields held by them.
